@@ -10,6 +10,8 @@
 
 > 最新港股 artifacts：`report_date=2026-05-27`。Master v1 年化 `45.69%`、Sharpe `1.67`、最大回撤 `-16.5%`；相對 `2800.HK` 共存期總超額 `+147.2%`，相對 `2828.HK` 共存期總超額 `+99.2%`。Master = Benchmark Beater v1.1 core + Day Trade v1.1 intraday overlay。
 
+[相依套件](requirements.txt) · [網頁原始檔](index.html)
+
 ## 雙策略架構
 
 | | v8.5 Momentum | Sector Rotation v2 |
